@@ -1,8 +1,20 @@
+# All data files
 data/
+
+# Large individual CSVs if outside data folder
 *.csv
+
+# Output folder (optional - remove this line if you want charts uploaded)
+# output/
+
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
+
+# VS Code
 .vscode/
+
+# OS files
 .DS_Store
 Thumbs.db
